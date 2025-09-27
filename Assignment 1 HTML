@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>  
+        <img src="images/lock in .jpg" >
+        <header class = "header">
+            
+            <nav class="navbar">
+               <li><a href="#">Home</a>><li>
+                <li><a href="#">About me</a><li>
+                <li><a href="#">Resume</a><li>
+                <li><a href="#">Vision Statement</a><li>
+
+            <h1>Jordan Wright's Personal Profile</h1>
+        
+        </header>
+            <section id="about">
+                <h2>About me</h2>
+                <p> My name is Jordan Wright and I'm currently a Junior Student of the University of Technology Jamaica pursuing my bachelor's degree in Computer Science. </p>
+            </section>
+    
+             <section id="hobbies">
+                <h2>Hobbies and Interests.</h2>
+                <ul>
+                    <li>Playing Basketball</li>
+                    <li>Watching Anime</li>
+                    <li>Listening to Music</li>
+                    <li>Working Out</li>
+                    <li>Watching Documentaries</li>
+                </ul>
+            </section>
+            
+        </header>
+        <section id="Resumed">
+            <h2> Resume </h2>
+            <p> I was an assistant photographer for Devon Bigg's Photography.
+                I was also a lifeguard for Premier Pools in Maryland.
+                Both were summer jobs. <p>
+
+        </section>
+        
+    </header>
+    <Section id="VS">
+        <h2> Vision Statement </h2>
+        <p> My Vision is to leverage my skills in computer science and leadership to create innovative technologies as having a successful business based on my knowledge about software. 
+            Currently my missions are to graduate with my bachelor's and win national championship with UTECH's basketball team.</p>
+    </Section>
+
+            
+    </header>
+            <section id="contact">
+                <h2>Contact Information</h2>
+                <p>Email: <a href="mailto:jw5812009@gmail.com"> 
+                   jw5812009@gmail.com</a></p>
+                <p> Number:+18764036959 <p>
+
+            </section>
+        
+
+            <a href="#" ><img src="images/icon.svg"  alt =""style = "position: fixed; right: 2%; top: 85%; width: 70px;" class="scrolltotop" ></a>  
+    
+    
+        </footer>
+        </body>
+
+    </html>
